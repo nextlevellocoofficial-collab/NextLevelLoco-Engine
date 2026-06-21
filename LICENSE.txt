@@ -1,0 +1,135 @@
+NEXTLEVEL LOCO CUSTOM ATTRIBUTION LICENSE
+Version 1.0.0
+============================================
+
+Copyright (c) 2026 NextLevel Loco (Hakan). All Rights Reserved.
+
+This license governs the use, copying, modification, and distribution of the
+software and associated documentation files (the "Software") owned and
+developed by NextLevel Loco (Hakan).
+
+By using, copying, modifying, or distributing this Software, you agree to
+the terms and conditions of this license. If you do not agree, you may not
+use, copy, modify, or distribute the Software.
+
+1. DEFINITIONS
+   ------------
+   "Software" means the source code, object code, documentation, and any
+   related materials provided under this license.
+   
+   "Licensor" means NextLevel Loco (Hakan), the copyright holder.
+   
+   "Licensee" means any individual or entity exercising rights under this
+   license.
+
+2. GRANT OF LICENSE
+   -----------------
+   Subject to the terms and conditions of this license, the Licensor hereby
+   grants the Licensee a non-exclusive, non-transferable, royalty-free
+   license to:
+   
+    a) Use the Software for any purpose, including commercial applications.
+    b) Copy and distribute verbatim copies of the Software.
+    c) Modify the Software for personal or internal use.
+    d) Distribute modified versions of the Software, provided that all
+       modifications are clearly documented and attributed.
+
+3. ATTRIBUTION REQUIREMENTS
+   -------------------------
+   All copies of the Software, modified or unmodified, in whole or in part,
+   must retain the following attribution in source code headers:
+   
+   "Copyright (c) 2026 NextLevel Loco (Hakan). All Rights Reserved.
+     Licensed under the NextLevel Loco Custom Attribution License."
+   
+   Additionally, any commercial game or application using this Software
+   MUST include the following credit in the game's credits screen under
+   the "Engine" or "Motor" section:
+   
+   "NextLevel Loco (https://x.com/legend_3225)"
+   
+   This credit must be clearly visible and cannot be hidden behind
+   additional menus or obscure locations.
+
+4. COMMERCIAL USE
+   ---------------
+   Commercial use of the Software is permitted free of charge. This
+   includes but is not limited to:
+   
+   - Incorporating the Software into commercial games or applications
+   - Selling products built with the Software
+   - Using the Software in a commercial studio or team
+   
+   The Licensee retains 100% of all revenue generated from their product.
+   No royalties, fees, or revenue sharing are required.
+   
+   The only condition for commercial use is compliance with the
+   Attribution Requirements (Section 3 of this license), which requires
+   the following credit in the game's credits screen:
+   
+   "NextLevel Loco (https://x.com/legend_3225)"
+
+5. VERIFICATION AND INTEGRITY
+   ---------------------------
+   The Software includes an integrity verification system that detects
+   unauthorized modifications. Tampering with, removing, or bypassing this
+   system is strictly prohibited and constitutes a violation of this license.
+   
+   The embedded verification signature is:
+   "NextLevelLoco_Engine_v1_0_0_Protected"
+
+6. RESTRICTIONS
+   -------------
+   The Licensee shall NOT:
+   a) Remove or alter any copyright notices or license terms.
+   b) Remove, disable, or bypass the integrity verification system.
+   c) Use the Software in violation of applicable laws.
+   d) Claim ownership or authorship of the original Software.
+   e) Use the Licensor's name, logo, or trademarks without permission.
+
+7. DISCLAIMER OF WARRANTY
+   -----------------------
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+   
+   IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING
+   FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+   DEALINGS IN THE SOFTWARE.
+
+8. LIMITATION OF LIABILITY
+   ------------------------
+   To the maximum extent permitted by applicable law, in no event shall the
+   Licensor be liable for any special, incidental, indirect, or consequential
+   damages whatsoever (including but not limited to damages for loss of
+   profits, business interruption, loss of information, or personal injury)
+   arising out of the use of or inability to use the Software, even if the
+   Licensor has been advised of the possibility of such damages.
+
+9. TERMINATION
+   ------------
+   This license is effective until terminated. The Licensee's rights under
+   this license will terminate automatically without notice if the Licensee
+   fails to comply with any of its terms. Upon termination, the Licensee
+   must destroy all copies of the Software.
+
+10. GOVERNING LAW
+    --------------
+    This license shall be governed by and construed in accordance with the
+    laws of Turkey, without regard to its conflict of law provisions.
+
+11. SEVERABILITY
+    -------------
+    If any provision of this license is held to be unenforceable, the
+    remaining provisions shall continue in full force and effect.
+
+12. ENTIRE AGREEMENT
+    -----------------
+    This license constitutes the entire agreement between the parties
+    concerning the Software and supersedes any prior agreements or
+    understandings.
+
+============================================
+NextLevel Loco (Hakan)
+Contact: For licensing inquiries, please reach out to the copyright holder.
